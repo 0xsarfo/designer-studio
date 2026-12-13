@@ -9,6 +9,10 @@ There are two ways to use it:
 - **Studio**: a chat web app (`web/`). You talk, it designs, you steer slide by slide and export.
 - **Designer connector**: a remote MCP server (`web/server/mcp/`). Your own Claude does the design work and the server only draws. You can add it to claude.ai or Claude Code with a single URL.
 
+## Credit
+
+This project exists because of [publikphigor](https://x.com/publikphigor), who [gave away a free PDF guide](https://x.com/publikphigor/status/2131420187429654548) with the prompts and skills behind their carousels. Their carousels are why I started building the studio, and the `loud` style was studied from their public Flyer Carousel examples. No assets were copied. Go follow them.
+
 ## Sample: a fan carousel made with the studio
 
 Six slides about Kweku Smoke's run on Ghana Apple Music. Each slide uses a different photo of him, cut out so giant type sits behind him, and carries a short line from fans on X.
@@ -85,5 +89,5 @@ A hosted copy runs at `https://designer.trustcheckapp.com/mcp`. To use it in cla
 
 - Code: MIT (see `LICENSE`).
 - Fonts in `web/public/fonts/`: SIL Open Font License (Inter, Bowlby One, Familjen Grotesk and the rest; licence files sit next to them).
-- `loud` was studied from publikphigor's public Flyer Carousel examples. No assets were copied.
+- `loud` was studied from publikphigor's public Flyer Carousel examples (see Credit). No assets were copied.
 - Sample photos: see the note under the samples.
