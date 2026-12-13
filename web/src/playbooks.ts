@@ -1,0 +1,26 @@
+// Starters on the welcome screen. Each fills the message box with a prompt; the brain knows the full shapes.
+// [Brackets] are the parts to replace; the first one is selected so the person can type straight over it.
+export const PLAYBOOKS: { name: string; blurb: string; prompt: string }[] = [
+  { name: 'Funny product carousel', blurb: 'Loud colours, clay characters, deadpan jokes',
+    prompt: 'A funny 6-slide carousel for [my business], a [what you sell] in [area, city]. Open [days and hours]. Handle [@handle]. Make the first slide impossible to scroll past.' },
+  { name: 'Event poster', blurb: 'One poster: date, place, price, how to book',
+    prompt: 'A poster for [event name] on [date] at [place]. Tickets [price], book on [phone or link]. The feeling: [fun / classy / loud].' },
+  { name: 'Flaws that win', blurb: 'Their work looks rough, yet it wins. Why?',
+    prompt: 'A carousel using the "Flaws that win" playbook about [a person or brand whose work looks rough but wins]. Lesson for my audience of [who]. My handle is [@handle]. End with: [your call to action].' },
+  { name: 'Same product, higher price', blurb: 'Same thing, 20x the price, people still pay',
+    prompt: 'A carousel using the "Same product, higher price" playbook. The example: [who sells what, for how much, and the facts I know]. My audience: [who]. Handle [@handle]. Call to action: [what you want them to do].' },
+  { name: 'One message', blurb: 'The bold message is the one that gets heard',
+    prompt: 'A carousel using the "One message" playbook. Examples to use: [2 to 4 people, their message, how it paid them]. Handle [@handle]. Comment keyword: [WORD].' },
+  { name: 'No shame', blurb: 'They promote nonstop. You hide your work.',
+    prompt: 'A carousel using the "No shame" playbook. Main example: [someone admired who promotes their own work all the time]. My audience: [who]. Handle [@handle]. Comment keyword: [WORD].' },
+  { name: 'Dream clients', blurb: '"Imagine a CEO books you every month…"',
+    prompt: 'A carousel using the "Dream clients" playbook for [my service]. My dream clients are [kinds of clients]. I am giving away [a free guide or checklist]. Comment keyword: [WORD]. Handle [@handle].' },
+  { name: 'Tell it to sell it', blurb: 'Nothing sells if you don\'t tell',
+    prompt: 'A carousel using the "Tell it to sell it" playbook for [small business owners / creatives / ...] in [place]. Handle [@handle].' },
+  { name: 'Known for', blurb: 'Who owns which lane, then: what about you?',
+    prompt: 'A carousel using the "Known for" playbook. The people (I will upload their photos): [Name: what they are known for; Name: ...]. Handle [@handle].' },
+  { name: 'What if', blurb: 'Would you pay $10 a month to learn from them?',
+    prompt: 'A carousel using the "What if" playbook about [my offer / programme]. Example experts: [types of experts]. My real numbers: [followers, price, results, or say "use labelled examples"]. Handle [@handle].' },
+  { name: 'Build your own doors', blurb: 'No family name? Build your own name.',
+    prompt: 'A carousel using the "Build your own doors" playbook for [my community / course / service]. Who it is for: [who]. Call to action: [comment WORD / join link]. Handle [@handle].' },
+];

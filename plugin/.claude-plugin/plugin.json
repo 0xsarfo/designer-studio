@@ -1,0 +1,7 @@
+{
+  "name": "designer",
+  "version": "0.1.0",
+  "description": "Type /designer and what you want: social carousels, posters and flyers, drawn as PNG, PDF and ZIP. Your Claude designs it, the Designer connector draws it. Free.",
+  "author": { "name": "Elliot" },
+  "keywords": ["design", "carousel", "poster", "flyer", "social media", "instagram", "linkedin"]
+}

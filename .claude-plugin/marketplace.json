@@ -1,0 +1,7 @@
+{
+  "name": "designer-studio",
+  "owner": { "name": "Elliot" },
+  "plugins": [
+    { "name": "designer", "source": "./plugin", "description": "/designer: carousels, posters and flyers as PNG, PDF and ZIP." }
+  ]
+}
